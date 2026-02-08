@@ -1,0 +1,11 @@
+id,text,score
+1,Daft is a distributed DataFrame library for Python,0.92
+2,User-defined functions allow custom processing logic,0.78
+3,Batch UDFs process entire columns for better performance,0.65
+4,Class-based UDFs support stateful initialization,0.45
+5,The Ray runner enables distributed execution,0.88
+6,GPU acceleration is supported via resource requests,0.55
+7,Query plans can be inspected with explain(),0.32
+8,Custom metrics track UDF performance,0.71
+9,Generators yield multiple output rows per input,0.15
+10,Async UDFs support concurrent I/O operations,0.83

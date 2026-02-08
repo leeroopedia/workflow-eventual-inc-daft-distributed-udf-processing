@@ -1,0 +1,12 @@
+getdaft>=0.4.0
+pyarrow>=12.0.0
+numpy>=1.24.0
+pyyaml>=6.0
+
+# Optional: for distributed execution
+# ray[default]>=2.7.0
+
+# Optional: for ML model UDFs
+# torch>=2.0.0
+# transformers>=4.30.0
+# sentence-transformers>=2.2.0

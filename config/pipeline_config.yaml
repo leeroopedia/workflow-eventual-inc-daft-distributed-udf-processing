@@ -1,0 +1,42 @@
+# Pipeline Configuration
+# Adjust these settings to match your data and compute environment.
+
+# Data source settings
+data:
+  # Input format: "csv", "parquet", or "json"
+  input_format: "csv"
+  # Path to input data (local path, s3://, or gs://)
+  input_path: "examples/sample_data.csv"
+  # Output directory for results
+  output_path: "output/"
+  # Output format: "parquet" or "csv"
+  output_format: "parquet"
+  # Parquet compression: "snappy", "gzip", "zstd", "lz4"
+  compression: "snappy"
+
+# UDF settings
+udf:
+  # Batch size for batch UDFs (number of rows per batch)
+  batch_size: 1024
+  # Max retries on UDF failure
+  max_retries: 3
+  # Error handling: "raise", "log", or "ignore"
+  on_error: "raise"
+
+# Resource settings
+resources:
+  # Number of GPUs per UDF instance (0 for CPU-only)
+  num_gpus: 0
+  # Max concurrent UDF instances
+  max_concurrency: 4
+  # Whether to run UDFs in separate processes
+  use_process: null  # null = auto-detect
+
+# Execution settings
+execution:
+  # Runner: "native" or "ray"
+  runner: "native"
+  # Ray cluster address (only used when runner is "ray")
+  ray_address: null
+  # Number of preview rows when collecting results
+  preview_rows: 8
